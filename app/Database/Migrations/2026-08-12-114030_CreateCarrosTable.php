@@ -14,6 +14,7 @@ class CreateCarrosTable extends Migration
             'modelo'=>['type'=>'VARCHAR','constraint'=>'100'],
             'motor'=>['type'=>'VARCHAR','constraint'=>'25'],
             'ano'=>['type'=>'INT','constraint'=>4],
+            'km'=>['type'=>'INT','constraint'=>10, 'unsigned'=>true],
             'valor'=>['type'=>'DECIMAL','constraint'=>'8,2'],
         ]);
         $this->forge->addKey('id',true);
